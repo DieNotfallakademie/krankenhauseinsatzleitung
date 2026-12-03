@@ -2,37 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://krankenhauseinsatzleitung.com/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://krankenhauseinsatzleitung.com/funktionen</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krankenhauseinsatzleitung.com/pilotpartner</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://krankenhauseinsatzleitung.com/vision</loc>
-    <lastmod>2026-10-31</lastmod>
+    <loc>https://krankenhauseinsatzleitung.com/betrieb</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://krankenhauseinsatzleitung.com/vergleich</loc>
-    <lastmod>2026-10-31</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://krankenhauseinsatzleitung.com/leistungen</loc>
-    <lastmod>2026-10-31</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://krankenhauseinsatzleitung.com/vision</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://krankenhauseinsatzleitung.com/kontakt</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

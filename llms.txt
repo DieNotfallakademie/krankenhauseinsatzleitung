@@ -1,13 +1,14 @@
 # KRISENSTAB
 
-> KRISENSTAB ist eine Software für die Krankenhauseinsatzleitung (Krisenstab im Krankenhaus). Sie unterstützt die Stabsarbeit mit Lageübersicht, Aufgaben, Checklisten, Einsatztagebuch und Stabssitzungen; zwölf Zusatzmodule erweitern das Grundmodul. Die Software befindet sich im Pilotbetrieb; Pilotkrankenhäuser werden gesucht. Anbieter: Die Notfallakademie UG (haftungsbeschränkt), Berlin.
+> KRISENSTAB ist eine Software zur Unterstützung der Führungs- und Stabsarbeit im Krankenhaus (Krankenhauseinsatzleitung). Sie wird von der Die Notfallakademie UG (haftungsbeschränkt), Berlin, entwickelt und befindet sich in der Pilotphase. Die Website nennt keine festen Preise, keine Modulzahl und keine Zusagen zu Datenschutz, Offline-Betrieb oder Rechtssicherheit. Produktansichten zeigen erfundene Demo-Daten.
 
 ## Seiten
 
-- [Startseite](https://krankenhauseinsatzleitung.com/): Überblick über KRISENSTAB
-- [Vision](https://krankenhauseinsatzleitung.com/vision): Warum es KRISENSTAB gibt und warum eine Krankenhauseinsatzleitung ein eigenes Programm braucht
-- [Module](https://krankenhauseinsatzleitung.com/funktionen): Grundmodul und Zusatzmodule
-- [Vergleich](https://krankenhauseinsatzleitung.com/vergleich): Papier, generische Lage-Software und KRISENSTAB im Vergleich
-- [Leistungen](https://krankenhauseinsatzleitung.com/leistungen): Software mit Schulung oder Rundum-Sorglos-Paket
-- [Pilotpartner](https://krankenhauseinsatzleitung.com/pilotpartner): Konditionen und Ablauf für Pilotkrankenhäuser
-- [Kontakt](https://krankenhauseinsatzleitung.com/kontakt): Demo anfragen, Pilotpartner werden
+- [Startseite](https://krankenhauseinsatzleitung.com/): Überblick, unterstützte Aufgaben im Stab, Einblick in die Anwendung
+- [Funktionen und Stand](https://krankenhauseinsatzleitung.com/funktionen): Funktionen mit Angabe, welche Ansichten gezeigt werden und welcher Stand auf Anfrage genannt wird
+- [Pilotphase](https://krankenhauseinsatzleitung.com/pilotpartner): Ziele, geeignete Häuser und vorgesehener Ablauf der Pilotpartnerschaft
+- [Betrieb und Sicherheit](https://krankenhauseinsatzleitung.com/betrieb): Fragen zu Betrieb, Datenschutz und Sicherheit, die vor einer Einführung zu klären sind
+- [Arbeitsweisen im Vergleich](https://krankenhauseinsatzleitung.com/vergleich): Papier, Whiteboard und KRISENSTAB je Aufgabe im Stab
+- [Leistungen und Einführung](https://krankenhauseinsatzleitung.com/leistungen): Bausteine einer Einführung
+- [Vision](https://krankenhauseinsatzleitung.com/vision): Haltung und Produktideen
+- [Kontakt](https://krankenhauseinsatzleitung.com/kontakt): Produktvorstellung oder Informationen zur Pilotphase anfragen

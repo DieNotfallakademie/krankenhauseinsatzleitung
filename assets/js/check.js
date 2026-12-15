@@ -159,6 +159,16 @@ function summary() {
   const crit = questions.map((q, i) => q.critical && points[i] === 0 ? q.short : null).filter(Boolean)
   return `${points.reduce((a, b) => a + b, 0)}/${MAX}; erprobt ${answers.filter(a => options[a].points === 3).length}/${N}; Antworten: ${points.map((p, i) => 'F' + (i + 1) + '=' + (options[answers[i]].unknown ? '?' : p)).join(' ')}` + (crit.length ? '; kritisch: ' + crit.join(', ') : '')
 }
+function report() {
+  const points = answers.map(a => options[a].points), score = points.reduce((a, b) => a + b, 0)
+  const band = bands.find(b => score >= b.min) || bands[bands.length - 1]
+  const lines = [`Ergebnis: ${score} von ${MAX} Punkten, ${band.title}`,
+    `Praktisch erprobt: ${answers.filter(a => options[a].points === 3).length} von ${N}. Nur auf Papier: ${answers.filter(a => options[a].paper).length}. Nicht beurteilbar: ${answers.filter(a => options[a].unknown).length}.`, '']
+  const crit = questions.filter((q, i) => q.critical && points[i] === 0)
+  lines.push('Kritische Einzelmängel: ' + (crit.length ? crit.map(q => q.short).join('; ') : 'keine'), '', 'Antworten im Einzelnen:')
+  questions.forEach((q, i) => lines.push(`${i + 1}. ${q.short}${q.critical ? ' (kritisch)' : ''}: ${options[answers[i]].label} [${points[i]}/3]`))
+  return lines.join('\n')
+}
 async function submit(topic) {
   if (!form.reportValidity()) return
   const values = Object.fromEntries(['person', 'role', 'clinic', 'email', 'website'].map(id => [id, el(id).value.trim()]))
@@ -168,7 +178,7 @@ async function submit(topic) {
   try {
     key ||= crypto.randomUUID()
     const res = await fetch('/api/anfrage', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...values, topic, source: 'check', key, result: summary() }), signal: AbortSignal.timeout(15000) })
+      body: JSON.stringify({ ...values, topic, source: 'check', key, result: summary(), report: report() }), signal: AbortSignal.timeout(15000) })
     if (!res.ok || (await res.json()).ok !== true) throw Error()
     form.reset(); key = undefined
     out.textContent = topic === 'Krisenstab-Check'

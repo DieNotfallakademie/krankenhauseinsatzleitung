@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krisenstab-Check | Wie gut ist Ihre Krankenhausführung vorbereitet?</title>
+<meta name="description" content="Neun Fragen, unter vier Minuten, sofortige Auswertung: Prüfen Sie, wie gut Ihre Krankenhauseinsatzleitung auf die nächste Krise vorbereitet ist.">
+<link rel="canonical" href="https://krankenhauseinsatzleitung.com/check">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#07131b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KRISENSTAB">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Krisenstab-Check | Ihr Krankenhaus hat einen KAEP. Aber kann es auch Krise?">
+<meta property="og:description" content="Neun Fragen, unter vier Minuten, sofortige Auswertung für Krankenhausführung und Krankenhauseinsatzleitung.">
+<meta property="og:url" content="https://krankenhauseinsatzleitung.com/check">
+<meta property="og:image" content="https://krankenhauseinsatzleitung.com/assets/img/og-krisenstab.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='11' fill='%23122331'/><g fill='none' stroke='%23e7f2f4' stroke-width='2.6' stroke-linecap='round'><path d='M20 5V11.5'/><path d='M20 28.5V35'/><path d='M5 20H11.5'/><path d='M28.5 20H35'/><circle cx='20' cy='20' r='8.5'/></g><circle cx='20' cy='20' r='4' fill='%232a97ae'/></svg>">
+<link rel="preload" href="/assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/css/home.css?v=1">
+<script defer src="/assets/js/check.js?v=1"></script>
+</head>
+<body class="check-page">
+<svg width="0" height="0" class="sprite" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol></svg>
+
+<header class="nav">
+  <a class="brand" href="/" aria-label="KRISENSTAB – Startseite"><img src="/assets/img/zeichen-hell.svg" alt="" width="30" height="30"><span>KRISENSTAB</span></a>
+  <nav id="links" aria-label="Hauptnavigation"><a href="/">Zur Startseite</a></nav>
+  <a class="btn btn-sm" href="/#kontakt">Demo anfragen</a>
+  <button id="menu" aria-label="Menü" aria-expanded="false" aria-controls="links" hidden><i></i><i></i></button>
+</header>
+
+<main class="check">
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- Einstieg -->
+  <section id="intro" class="c-wrap c-intro">
+    <p class="clock"><b>Samstag, 02:37 Uhr.</b> Ein Großschadensereignis mit zahlreichen Schwerverletzten wird angekündigt. Die ersten Patienten treffen in wenigen Minuten ein. Die Geschäftsführung ist nicht vor Ort.</p>
+    <h1>Ihr Krankenhaus hat einen KAEP.<br><em>Aber kann es auch Krise?</em></h1>
+    <p class="lead">Wer führt jetzt Ihr Krankenhaus? Wer trifft Entscheidungen? Und wann ist Ihre Krankenhauseinsatzleitung arbeitsfähig? Neun Fragen, die jede Krankenhausgeschäftsführung beantworten können sollte: von der Führung über die Alarmierung bis zur digitalen Stabsarbeit.</p>
+    <div class="actions"><button class="btn" id="start">Krisenstab-Check starten <svg><use href="#arrow"/></svg></button></div>
+    <p class="meta">Unter 4 Minuten · 9 Fragen · Sofortige Auswertung · Ohne Anmeldung</p>
+    <noscript><p class="meta">Für den Check wird JavaScript benötigt.</p></noscript>
+  </section>
+
+  <!-- Fragen -->
+  <section id="quiz" class="c-wrap" hidden>
+    <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="9" aria-valuenow="1"><i></i></div>
+    <p class="q-meta"><span id="qnum">01</span> / <span id="qmax">09</span> · <span id="qtopic"></span></p>
+    <fieldset id="qbox">
+      <legend id="qtitle"></legend>
+      <p id="qtext"></p>
+      <div class="answers" id="answers"></div>
+    </fieldset>
+    <button class="link back" id="back" type="button">← Zurück</button>
+  </section>
+
+  <!-- Ergebnis -->
+  <section id="result" class="c-wrap" hidden>
+    <p class="q-meta">Ihr Ergebnis</p>
+    <div class="score"><b id="score">0</b><span>von <span id="max">27</span> Punkten</span></div>
+    <div class="bar-score" aria-hidden="true"><i id="scorebar"></i></div>
+    <h2 id="verdict"></h2>
+    <p class="lead" id="verdicttext"></p>
+    <p class="tested" id="tested"></p>
+    <div class="profile" id="profile" aria-label="Profil nach Themenblöcken"></div>
+
+
+    <div class="critical" id="critical" hidden>
+      <h3>Kritische Einzeldefizite</h3>
+      <p>Diese Punkte zählen unabhängig von der Gesamtpunktzahl. Ein gutes Ergebnis an anderer Stelle gleicht sie nicht aus.</p>
+      <ul id="criticallist"></ul>
+    </div>
+
+    <h3 class="sub">Ihre wichtigsten Handlungsfelder</h3>
+    <ol class="fields" id="fields"></ol>
+    <p class="note-unknown" id="unknown" hidden></p>
+
+    <div class="why" id="why">
+      <h3 class="sub">Was dahintersteckt</h3>
+      <p class="why-intro">Die Fragen folgen nicht der Bürokratie, sondern dem, was Forschung und Einsatzpraxis zur Stabsarbeit zeigen. Die Themen, bei denen Sie schwach abgeschnitten haben, sind aufgeklappt.</p>
+
+      <details data-q="5 6 7">
+        <summary>Ein gemeinsames mentales Modell: derselbe Film im Kopf</summary>
+        <div>
+          <p>Jedes Stabsmitglied baut sich aus Informationen und Wahrnehmungen ein eigenes Bild der Lage. In dynamischen Lagen laufen diese Bilder schnell auseinander, ohne dass es jemand merkt. Der Stab entscheidet dann auf unterschiedlicher Grundlage, und genau das kostet Zeit und Qualität.</p>
+          <p>Die Stabsarbeitsforschung beschreibt fünf Bausteine, die der Stab teilen muss: <b>Lage und Aufgaben</b>, <b>Team</b>, <b>Prozesse und Strukturen</b>, <b>Ressourcen</b> sowie <b>Umgebung</b>. Ein Teil davon lässt sich nur vorab herstellen: Wer kennt die Aufgaben und Schnittstellen der anderen Funktionen? Das entsteht durch regelmäßiges gemeinsames Üben, nicht im Ereignis.</p>
+          <p><b>Im Ereignis</b> gleicht der Lagevortrag zur Unterrichtung die Bilder ab: bei wesentlichen Lageänderungen und bei jeder Schichtübergabe. Er braucht eine moderierte Rückfrage- und Austauschzeit, klare Zeitgrenzen durch die Stabsleitung, und er verzichtet auf Abkürzungen und Fachjargon, den nicht alle teilen. Dazu gehört die Angabe, wie alt die Informationen im Lagebild sind.</p>
+        </div>
+      </details>
+
+      <details data-q="1 3 7">
+        <summary>Entscheidungen im Stab: schnell ist nicht dasselbe wie gut</summary>
+        <div>
+          <p>Unter Zeitdruck entscheiden Menschen überwiegend intuitiv. Das ist bei erfahrenen Führungskräften in vertrauten Lagen oft richtig, kann aber bei ungewohnten Lagen in Fallen führen. Zwei Fehlerquellen beschreibt Daniel Kahneman: <b>Bias</b> (systematische Verzerrung, etwa der Hang, nur bestätigende Hinweise zu sehen) und <b>Noise</b> (zufällige Streuung: Dieselbe Frage führt je nach Person, Tageszeit oder Stimmung zu unterschiedlichen Urteilen).</p>
+          <p>Bias lässt sich im Stab teilweise sichtbar machen, etwa durch eine Person, die die Entscheidungsfindung beobachtet und auf Verzerrungen hinweist. Noise bekämpft man vorbeugend durch <b>Entscheidungshygiene</b>: Entscheidungen in Teilbewertungen zerlegen, Informationen unabhängig von mehreren Personen bewerten lassen, Standardvorgehen für typische Lagen festlegen (zum Beispiel den ersten Schritten bei Ausfall von Netz oder Strom) und jede wesentliche Entscheidung <b>mit Begründung protokollieren</b>.</p>
+          <p>Und: Wer ohne erreichbare Geschäftsführung entscheiden soll, muss das vorher geklärt, geübt und schriftlich übertragen bekommen. Nicht jede Entscheidung darf im Ereignis erst entstehen.</p>
+        </div>
+      </details>
+
+      <details data-q="2 7 9">
+        <summary>Der Faktor Mensch: Stress, Erschöpfung, Kommunikation</summary>
+        <div>
+          <p>Stress verschiebt Entscheidungen hin zu einfachen Lösungen und schränkt Wahrnehmung und Informationsverhalten ein. Lang andauernde Lagen führen zu Erschöpfung, deren Wirkung auf Reaktionszeit und Urteilsvermögen in der Fachliteratur mit der von Alkohol verglichen wird. Dazu kommen Kommunikationsfehler: Informationen, die vollständig und verständlich übermittelt wurden, werden trotzdem nicht verstanden.</p>
+          <p>Was hilft: <b>Schulungen zu menschlichen Faktoren</b> nach dem Vorbild des Crew Resource Management aus Luftfahrt und Notfallmedizin, Nachfragen nicht nur zulassen, sondern aktiv einfordern, Aufträge <b>eindeutig formulieren, an eine Person adressieren und dokumentieren</b>, und <b>Ablösungen vorausschauend planen</b>. Eine geplante Ablösung ist kein Zeichen mangelnder Durchhaltefähigkeit, sondern von Führungskompetenz.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Grundlagen und weiterführende Literatur</summary>
+        <div>
+          <ul class="refs">
+            <li>Hofinger, G., Heimann, R. (Hrsg.): <i>Handbuch Stabsarbeit. Führungs- und Krisenstäbe in Einsatzorganisationen, Behörden und Unternehmen.</i> Springer, Berlin 2016.</li>
+            <li>Künzer, L., Knigge, I., Hofinger, G.: <i>Gemeinsame Lagebilder und gemeinsame mentale Modelle in Stäben.</i> In: Hofinger, G. (Hrsg.): Kommunikation in kritischen Situationen, 2. Aufl., Verlag für Polizeiwissenschaft, Frankfurt 2012.</li>
+            <li>Gißler, D.: <i>Einsätze wirksam führen. Eine universale Führungstheorie für die Gefahrenabwehr und das Krisenmanagement.</i> Kohlhammer, Stuttgart 2021.</li>
+            <li>Klein, G.: <i>Natürliche Entscheidungsprozesse.</i> Junfermann, Paderborn 2003.</li>
+            <li>Kahneman, D.: <i>Schnelles Denken, langsames Denken.</i> Siedler, München 2011.</li>
+            <li>Kahneman, D., Sibony, O., Sunstein, C. R.: <i>Noise. Was unsere Entscheidungen verzerrt und wie wir sie verbessern können.</i> Siedler, München 2021.</li>
+            <li>Feuerwehr-Dienstvorschrift 100 (FwDV 100): <i>Führung und Leitung im Einsatz. Führungssystem.</i></li>
+            <li>BBK: <a href="https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Gesundheit/KAEP/handbuch-kaep.pdf?__blob=publicationFile&amp;v=19" target="_blank" rel="noopener">Handbuch Krankenhausalarm- und -einsatzplanung</a>.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <div class="lead-box">
+      <h3>Wie können Sie diese Lücken schließen?</h3>
+      <p>Erhalten Sie Ihre persönliche Auswertung mit konkreten Handlungsempfehlungen, priorisierten Maßnahmen und einer Checkliste für die nächste Stabsübung.</p>
+      <form id="leadform" method="post" action="/api/anfrage">
+        <input hidden id="website" tabindex="-1" autocomplete="off">
+        <div class="grid2">
+          <label>Vor- und Nachname<input required autocomplete="name" id="person" maxlength="90"></label>
+          <label>Funktion<input required autocomplete="organization-title" id="role" maxlength="120"></label>
+          <label>Krankenhaus<input required autocomplete="organization" id="clinic" maxlength="120"></label>
+          <label>Dienstliche E-Mail-Adresse<input required type="email" autocomplete="email" id="email" maxlength="150"></label>
+        </div>
+        <small>Wir nutzen Ihre Angaben und Ihr Ergebnis zur Erstellung der Auswertung und zur Kontaktaufnahme. Bitte keine Patientendaten angeben. <a href="/datenschutz">Datenschutz</a></small>
+        <div class="actions">
+          <button class="btn" id="send" data-topic="Krisenstab-Check">Kostenfreie Detailauswertung anfordern <svg><use href="#arrow"/></svg></button>
+          <button class="btn ghost" id="talk" type="button" data-topic="Expertengespräch">30-minütiges Expertengespräch vereinbaren</button>
+        </div>
+        <output aria-live="polite"></output>
+      </form>
+    </div>
+
+    <p class="fine">Der Check ist eine orientierende Selbsteinschätzung und ersetzt keine Analyse vor Ort. Wie digitale Stabsarbeit aussehen kann, zeigt <a href="/#funktionen">KRISENSTAB</a>. Fachliche Grundlage unter anderem: <a href="https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Gesundheit/KAEP/handbuch-kaep.pdf?__blob=publicationFile&amp;v=19" target="_blank" rel="noopener">BBK-Handbuch Krankenhausalarm- und -einsatzplanung</a>. <button class="link" id="again" type="button">Check wiederholen</button></p>
+  </section>
+</main>
+
+<footer>
+  <div class="inner foot">
+    <span class="brand"><img src="/assets/img/zeichen-hell.svg" alt="" width="22" height="22"><span>KRISENSTAB</span></span>
+    <span>© Die Notfallakademie UG (haftungsbeschränkt)</span>
+    <a href="/funktionen">Funktionen</a>
+    <a href="/pilotpartner">Pilotphase</a>
+    <a href="/betrieb">Betrieb und Sicherheit</a>
+    <a href="/vergleich">Vergleich</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/vision">Vision</a>
+    <a href="/kontakt">Kontakt</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+  </div>
+</footer>
+</body>
+</html>

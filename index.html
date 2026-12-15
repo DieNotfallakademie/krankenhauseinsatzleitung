@@ -24,7 +24,9 @@
 <meta name="twitter:image" content="https://krankenhauseinsatzleitung.com/assets/img/og-krisenstab.jpg">
 <meta name="twitter:image:alt" content="KRISENSTAB: Übersichtsansicht der Anwendung mit erfundenen Demo-Daten">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='11' fill='%23122331'/><g fill='none' stroke='%23e7f2f4' stroke-width='2.6' stroke-linecap='round'><path d='M20 5V11.5'/><path d='M20 28.5V35'/><path d='M5 20H11.5'/><path d='M28.5 20H35'/><circle cx='20' cy='20' r='8.5'/></g><circle cx='20' cy='20' r='4' fill='%232a97ae'/></svg>">
-<link rel="stylesheet" href="/assets/css/style.css?v=9">
+<link rel="preload" href="/assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/css/home.css?v=1">
+<script defer src="/assets/js/home.js?v=1"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,354 +76,191 @@
   ]
 }
 </script>
+
 </head>
-<body>
+<body id="start">
 
-<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
 
-<div class="promo-bar">
-  <div class="wrap">
-    <span class="promo-badge">Pilotphase</span>
-    <span>KRISENSTAB befindet sich in der Pilotphase. Krankenhäuser, die die Anwendung erproben möchten, können sich melden.</span>
-    <a href="/pilotpartner">Zur Pilotphase</a>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="KRISENSTAB, Startseite">
-      <span class="mark"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#122331"/><g fill="none" stroke="#e7f2f4" stroke-width="2.4" stroke-linecap="round"><path d="M20 5V11.5"/><path d="M20 28.5V35"/><path d="M5 20H11.5"/><path d="M28.5 20H35"/><circle cx="20" cy="20" r="8.5"/></g><circle cx="20" cy="20" r="4" fill="#2a97ae"/></svg></span>
-      <span class="brand-name">KRISENSTAB<small>Stabsarbeit im Krankenhaus</small></span>
-    </a>
-    <nav class="main-nav" id="hauptnavigation" aria-label="Hauptnavigation">
-      <a href="/funktionen">Funktionen</a>
-      <a href="/#einblick">Einblick</a>
-      <a href="/pilotpartner">Pilotphase</a>
-      <a href="/betrieb">Betrieb und Sicherheit</a>
-      <a href="/kontakt">Kontakt</a>
-      <a href="/kontakt?anliegen=vorstellung" class="btn btn-primary">Vorstellung anfragen</a>
-    </nav>
-    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-controls="hauptnavigation">☰</button>
-  </div>
+<header class="nav">
+  <a class="brand" href="#start" aria-label="KRISENSTAB – Startseite">
+    <img src="/assets/img/zeichen-hell.svg" alt="" width="30" height="30"><span>KRISENSTAB</span>
+  </a>
+  <nav id="links" aria-label="Hauptnavigation">
+    <a href="#funktionen">Funktionen</a>
+    <a href="#uebung">Im Einsatz</a>
+    <a href="#pilot">Pilotphase</a>
+    <a href="/check">Check</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-sm" href="#kontakt">Demo anfragen</a>
+  <button id="menu" aria-label="Menü" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
 </header>
 
-<main id="inhalt">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="status-chip">Pilotphase · Pilotpartner gesucht</p>
-      <h1>Digitale Unterstützung für die Krankenhauseinsatzleitung</h1>
-      <p class="lead">KRISENSTAB unterstützt Krankenhausstäbe dabei, Lageinformationen, Aufgaben und Entscheidungen strukturiert zusammenzuführen. Die Anwendung befindet sich in der Pilotphase. Wir suchen Krankenhäuser, mit denen wir sie erproben und weiterentwickeln.</p>
-      <div class="hero-actions">
-        <a href="/kontakt?anliegen=vorstellung" class="btn btn-primary btn-lg">Produktvorstellung anfragen</a>
-        <a href="/pilotpartner" class="btn btn-outline btn-lg">Mehr zur Pilotphase</a>
-      </div>
-      <p class="hero-note">Die Ansicht zeigt die Anwendung mit erfundenen Demo-Daten (Aufnahme November 2026). Welche Funktionen gezeigt werden und welche noch offen sind, steht unter <a href="/funktionen">Funktionen und Stand</a>.</p>
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <a class="chip" href="#pilot"><i></i>Pilotphase aktiv · Pilotkliniken gesucht</a>
+    <h1>Ihr Stab weiß,<br><em>was jetzt zu tun ist.</em></h1>
+    <p>Lagebild, Aufträge und Beschlüsse Ihrer Krankenhauseinsatzleitung an einem Ort. So behält der Stab im Blick, was die Patientenversorgung gerade braucht.</p>
+    <div class="actions">
+      <a class="btn" href="#kontakt">Demo anfragen <svg><use href="#arrow"/></svg></a>
+      <a class="btn ghost" href="#funktionen">Software ansehen</a>
     </div>
-    <div class="hero-shot">
-      <div class="geraet">
-        <div class="geraet-kopf">
-          <span>KRISENSTAB · Lagemonitor</span>
-          <span class="demo">Demo-Daten</span>
-        </div>
-        <a class="zoom" href="/assets/img/screenshot-lagemonitor.webp?v=2" data-lightbox data-caption="Lagemonitor mit erfundenen Demo-Daten, Aufnahme November 2026">
-            <img src="/assets/img/screenshot-lagemonitor.webp?v=2" alt="Lagemonitor von KRISENSTAB mit Karte, Status des aktiven Szenarios, Fortschritt der Checklisten, kritischen Risiken und Aufgaben sowie Kapazitätslagebild je Bereich (Demo-Daten)" width="1500" height="741">
-            <span class="sr-only">Ansicht vergrößern</span>
-          </a>
+  </div>
+  <div class="stage" id="stage">
+    <div class="frame">
+      <img src="/assets/img/uebersicht.webp" alt="KRISENSTAB Übersicht während einer Übung zum Stromausfall, mit Demodaten" width="1600" height="1000" fetchpriority="high">
+    </div>
+    <small class="note">Fiktive Demodaten aus einer Übung</small>
+  </div>
+</section>
+
+<!-- FUNKTIONEN -->
+<section class="light funk" id="funktionen">
+  <div class="inner">
+    <div class="head reveal">
+      <h2>Was der Stab jetzt braucht.<br><span>Nicht mehr.</span></h2>
+      <p>Fünf Ansichten, die in der ersten Stunde zählen. Ohne Schulungstag, ohne Menülabyrinth.</p>
+    </div>
+    <div class="tour reveal">
+      <ul class="tour-list" role="tablist" aria-label="Funktionen">
+        <li><button role="tab" aria-selected="true" data-img="screenshot-lagemonitor.webp" data-alt="Lagemonitor mit Karte, Risiken und Kapazitäten, Demodaten">
+          <b>Lagebild</b><span>Wo besteht Handlungsbedarf? Karte, Risiken und Kapazitäten zeigen die aktuelle Lage.</span></button></li>
+        <li><button role="tab" aria-selected="false" data-img="aufgaben.webp" data-alt="Aufgabenliste mit Fristen und Bearbeitungsstand, Demodaten">
+          <b>Aufträge</b><span>Wer macht was? Aufträge verteilen und den Bearbeitungsstand verfolgen.</span></button></li>
+        <li><button role="tab" aria-selected="false" data-img="lageprotokoll.webp" data-alt="Lageprotokoll mit Informationen, Bewertungen und Beschlüssen, Demodaten">
+          <b>Lageprotokoll</b><span>Was wurde entschieden? Informationen, Bewertungen und Beschlüsse nachvollziehbar festhalten.</span></button></li>
+        <li><button role="tab" aria-selected="false" data-img="screenshot-erste-stunde.webp" data-alt="Erste Stunde: 13 Schritte nach der Aktivierung, Demodaten" data-top="1">
+          <b>Erste Stunde</b><span>Was kommt zuerst? Vier Gruppen führen durch die ersten 13 Schritte nach der Aktivierung.</span></button></li>
+        <li><button role="tab" aria-selected="false" data-img="screenshot-telefonliste.webp" data-alt="Telefonliste mit Kontakten nach Funktion, Demodaten">
+          <b>Telefonliste</b><span>Wer ist erreichbar? Kontakte nach Funktion oder Kategorie, Favoriten griffbereit.</span></button></li>
+      </ul>
+      <a class="shot" id="screen" href="/assets/img/screenshot-lagemonitor.webp" target="_blank" rel="noopener" aria-label="Bild vergrößern">
+        <img src="/assets/img/screenshot-lagemonitor.webp" alt="Lagemonitor mit Karte, Risiken und Kapazitäten, Demodaten" width="1500" height="741" loading="lazy" class="fit">
+      </a>
+      <p class="caption" id="caption" aria-live="polite">Wo besteht Handlungsbedarf? Karte, Risiken und Kapazitäten zeigen die aktuelle Lage.</p>
+    </div>
+    <small class="note reveal">Fiktive Demodaten · Zum Vergrößern auf das Bild klicken</small>
+  </div>
+</section>
+
+<!-- ÜBUNG -->
+<section class="dark uebung" id="uebung">
+  <div class="inner split">
+    <div class="reveal">
+      <h2>Jede Rolle kennt<br>den nächsten Schritt.</h2>
+      <p>Aus dem Krankenhausalarm- und -einsatzplan wird geübte Praxis, wenn Planung, Schulung und Übung mit der täglichen Vorbereitung Ihres Stabs zusammenkommen. Daran bauen wir.</p>
+    </div>
+    <div class="flow">
+      <div class="step reveal"><span>Nachricht · 08:14 Uhr</span><blockquote>„Wir brauchen Personal für die Papierdokumentation.“</blockquote><small>Notaufnahme an die Einsatzleitung</small></div>
+      <div class="step reveal"><span>Entscheidung</span><p>Der Stab klärt den Bedarf und hält den Beschluss im Lageprotokoll fest.</p></div>
+      <div class="step reveal"><span>Auftrag</span><p>Zwei Pflegekräfte, bis 09:00 Uhr. Mit Frist, Zuständigkeit und Status.</p></div>
+      <p class="plan reveal"><b>Geplant:</b> Die nächste Besetzung sieht beim Start, welche Aufträge und Rückfragen für ihre Funktion noch offen sind.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PILOT -->
+<section class="light pilot" id="pilot">
+  <div class="inner">
+    <div class="head reveal">
+      <h2>Eine Klinik. Ein Szenario.<br><span>Eine gemeinsame Übung.</span></h2>
+      <p>Für den Pilot brauchen wir eine Ansprechperson aus Ihrer IT, einen Übungstermin und die fachliche Rückmeldung Ihres Stabs.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><i>1</i><h3>Demo kennenlernen</h3><p>Wir zeigen, wie Ihr Stab bei einem simulierten Stromausfall mit KRISENSTAB arbeiten kann.</p></li>
+      <li class="reveal"><i>2</i><h3>Rollen und Umfang festlegen</h3><p>Szenario, Rollen und Funktionen wählen wir gemeinsam. Mit Ihrer IT klären wir Betrieb und Datenschutz.</p></li>
+      <li class="reveal"><i>3</i><h3>In einer Übung testen</h3><p>Ihr Team erprobt die Abläufe. Wir werten gemeinsam aus, was geholfen hat und was als Nächstes besser werden muss.</p></li>
+    </ol>
+    <div class="pilot-cta reveal">
+      <div class="photo" role="img" aria-label="Zwei Mitarbeitende einer Klinik vor einem Lagebildschirm"></div>
+      <div class="pilot-box">
+        <h3>Pilotklinik werden</h3>
+        <p>Wir suchen Kliniken, die ihren Stab mit uns unter realistischen Bedingungen üben wollen.</p>
+        <a class="btn" href="#kontakt" id="partner">Pilotklinik werden <svg><use href="#arrow"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="tight">
-  <div class="wrap">
-    <div class="facts">
-      <div><h2>Entwicklungsstand</h2><p>Pilotphase. Ob und in welchem Umfang die Anwendung in einem Haus im Realbetrieb eingesetzt wird, besprechen wir im Einzelfall.</p></div>
-      <div><h2>Produktansichten</h2><p>Aus der Anwendung aufgenommen, mit erfundenen Demo-Daten. Keine Patienten-, Beschäftigten- oder Kundendaten.</p></div>
-      <div><h2>Preise und Vertrag</h2><p>Zurzeit nicht veröffentlicht. Konditionen besprechen wir im Gespräch.</p></div>
+<!-- CHECK -->
+<section class="checkband" id="check">
+  <div class="inner">
+    <div class="reveal">
+      <h2>Ihr Krankenhaus hat einen KAEP.<br><span>Aber kann es auch Krise?</span></h2>
+      <p>Neun Fragen von der Führung über die Alarmierung bis zur digitalen Stabsarbeit. Samstag, 02:37 Uhr: Wer führt jetzt Ihr Haus?</p>
+    </div>
+    <div class="side reveal">
+      <div class="facts"><span>Unter 4 Minuten</span><span>9 Fragen</span><span>Sofortige Auswertung</span></div>
+      <a class="btn" href="/check">Kostenfreien Krisenstab-Check starten <svg><use href="#arrow"/></svg></a>
     </div>
   </div>
 </section>
 
-<section id="aufgaben">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="kicker">Aufgaben im Stab</p>
-      <h2>Welche Arbeitsschritte die Anwendung unterstützt</h2>
-      <p>Bei jeder Lage fallen im Stab ähnliche organisatorische Aufgaben an. Papier, Whiteboard und eingeübte Abläufe bleiben dafür sinnvolle Arbeitsmittel und Rückfallebenen. KRISENSTAB soll die Aufgaben an einem Ort zusammenführen. Die Übersicht ordnet jede Aufgabe dem Stand zu, den wir belegen können.</p>
-    </div>
-    <ul class="rows">
-      <li>
-        <div><h3>Erste Orientierung nach Aktivierung des Stabs</h3>
-        <p>Die Ansicht „Erste Stunde“ führt in Gruppen durch Ankommen, Sofortmaßnahmen, erste Handgriffe der eigenen Funktion und den Sitzungsrhythmus.</p></div>
-        <div class="stand"><span class="pill pill-gezeigt">Ansicht gezeigt</span></div>
-      </li>
-      <li>
-        <div><h3>Lageinformationen zusammenführen und aktualisieren</h3>
-        <p>Der Lagemonitor zeigt Karte, aktives Szenario, kritische Risiken und Aufgaben sowie das Kapazitätslagebild. Lageinformationen werden im Lageprotokoll und in Meldungen erfasst.</p></div>
-        <div class="stand"><span class="pill pill-gezeigt">Ansicht gezeigt</span><span class="hinweis">Lagemonitor. Lageprotokoll und Meldungen sind aufgeführt, aber hier nicht abgebildet.</span></div>
-      </li>
-      <li>
-        <div><h3>Aufträge erteilen und nachverfolgen</h3>
-        <p>Aufgaben mit Zuständigkeit und Bearbeitungsstand sowie Anträge und Freigaben. Kritische Aufgaben erscheinen im Lagemonitor.</p></div>
-        <div class="stand"><span class="pill pill-aufgefuehrt">In der Anwendung aufgeführt</span><span class="hinweis">Fristen und Statuslogik zeigen wir in der Produktvorstellung.</span></div>
-      </li>
-      <li>
-        <div><h3>Entscheidungen und wesentliche Ereignisse dokumentieren</h3>
-        <p>Lageprotokoll und Einsatztagebuch erfassen Informationen, Entscheidungen und Maßnahmen in zeitlicher Reihenfolge.</p></div>
-        <div class="stand"><span class="pill pill-aufgefuehrt">In der Anwendung aufgeführt</span><span class="hinweis">Welche Daten genau erfasst werden, zeigen wir in der Produktvorstellung.</span></div>
-      </li>
-      <li>
-        <div><h3>Informationen weitergeben und Besetzungen übergeben</h3>
-        <p>Nachrichten und Stabssitzungen für die Abstimmung im Stab. Für die Übergabe zwischen Besetzungen ist ein eigenes Modul vorgesehen.</p></div>
-        <div class="stand"><span class="pill pill-aufgefuehrt">In der Anwendung aufgeführt</span><span class="pill pill-anfrage">Stand auf Anfrage</span><span class="hinweis">Nachrichten, Stabssitzungen: aufgeführt. Schichtübergabe: Stand auf Anfrage.</span></div>
-      </li>
-    </ul>
-    <p style="margin-top:18px;font-size:14.5px;color:var(--text-muted);">Die Anwendung unterstützt die Stabsarbeit. Einweisung, Ausbildung und der abgestimmte Krankenhausalarm- und Einsatzplan (KAEP) bleiben davon unabhängig erforderlich. Entscheidungen treffen die zuständigen Personen.</p>
-  </div>
-</section>
-
-<section class="alt" id="einblick">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="kicker">Einblick in die Anwendung</p>
-      <h2>So sieht KRISENSTAB aus</h2>
-      <p>Drei Ansichten aus der Demo-Lage „Stromausfall Versorgungsgebiet Nord“. Name, Personen, Telefonnummern und Zahlen sind erfunden. Ein Klick vergrößert das Bild.</p>
-    </div>
-
-    <div class="showcase">
-      <div class="showcase-media">
-        <figure>
-          <a class="zoom" href="/assets/img/screenshot-lagemonitor.webp?v=2" data-lightbox data-caption="Lagemonitor mit erfundenen Demo-Daten, Aufnahme November 2026">
-            <img src="/assets/img/screenshot-lagemonitor.webp?v=2" alt="Lagemonitor von KRISENSTAB mit Karte, Status des aktiven Szenarios, Fortschritt der Checklisten, kritischen Risiken und Aufgaben sowie Kapazitätslagebild je Bereich (Demo-Daten)" width="1500" height="741" loading="lazy">
-            <span class="sr-only">Ansicht vergrößern</span>
-          </a>
-          <figcaption class="bildhinweis">Lagemonitor · Demo-Daten, Aufnahme November 2026</figcaption>
-        </figure>
-      </div>
-      <div class="showcase-copy">
-        <span class="frage">Wie erkennt der Stab die aktuelle Lage?</span>
-        <h3>Lagemonitor</h3>
-        <p>Karte und Seitenleiste zeigen auf einen Blick, welches Szenario aktiv ist, wer die Stabsleitung hat und wie weit die Checklisten sind. Gedacht ist die Ansicht für einen großen Bildschirm im Lageraum.</p>
-        <ul class="checklist">
-          <li>Aktives Szenario, Stabsleitung und Fortschritt der Checklisten</li>
-          <li>Kritische Risiken und kritische Aufgaben</li>
-          <li>Kapazitätslagebild je Bereich (Werte im Bild sind Demo-Werte)</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="showcase reverse">
-      <div class="showcase-media">
-        <figure>
-          <a class="zoom ausschnitt" href="/assets/img/screenshot-erste-stunde.webp?v=2" data-lightbox data-caption="Ansicht Erste Stunde mit erfundenen Demo-Daten, Aufnahme November 2026">
-            <img src="/assets/img/screenshot-erste-stunde.webp?v=2" alt="Ansicht „Erste Stunde“ in KRISENSTAB: Fortschrittsanzeige und Schritte in den Gruppen Ankommen, Sofortmaßnahmen, erste Handgriffe der Einsatzleitung und Rhythmus (Demo-Daten)" width="1600" height="1466" loading="lazy">
-            <span class="sr-only">Ansicht vergrößern</span>
-          </a>
-          <figcaption class="bildhinweis">Erste Stunde (Ausschnitt, vergrößerbar) · Demo-Daten, Aufnahme November 2026</figcaption>
-        </figure>
-      </div>
-      <div class="showcase-copy">
-        <span class="frage">Welche Unterstützung gibt es beim Start einer Lage?</span>
-        <h3>Erste Stunde</h3>
-        <p>Die Ansicht zeigt 13 Schritte in vier Gruppen und den Fortschritt. Ein Hinweis weist darauf hin, dass kein Schritt aufhält: Wer etwas anderes tun muss, springt heraus und kommt später zurück.</p>
-        <ul class="checklist">
-          <li>Ankommen: Position übernehmen, Lage in einem Satz erfassen</li>
-          <li>Sofortmaßnahmen, die für alle Funktionen gelten</li>
-          <li>Erste Handgriffe der jeweiligen Funktion, hier der Einsatzleitung</li>
-          <li>Rhythmus: erste Stabssitzung ansetzen, Ablösung bedenken</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="showcase">
-      <div class="showcase-media">
-        <figure>
-          <a class="zoom" href="/assets/img/screenshot-telefonliste.webp?v=2" data-lightbox data-caption="Telefonliste mit erfundenen Demo-Daten, Aufnahme November 2026">
-            <img src="/assets/img/screenshot-telefonliste.webp?v=2" alt="Telefonliste in KRISENSTAB mit Favoriten, Suchfeld, Kategoriefiltern und Kontakten mit Funktion, Telefon, E-Mail und Erreichbarkeit (Demo-Daten)" width="1600" height="1000" loading="lazy">
-            <span class="sr-only">Ansicht vergrößern</span>
-          </a>
-          <figcaption class="bildhinweis">Telefonliste · Demo-Daten, Aufnahme November 2026</figcaption>
-        </figure>
-      </div>
-      <div class="showcase-copy">
-        <span class="frage">Wer ist erreichbar, und unter welcher Nummer?</span>
-        <h3>Telefonliste</h3>
-        <p>Kontakte des Hauses und externer Stellen in einer Liste, nach Kategorie filterbar, mit Favoriten und Angabe der Erreichbarkeit. Die Pflege der Kontakte liegt beim Haus.</p>
-        <ul class="checklist">
-          <li>Kategorien: Intern, Extern, Behörde/Organisation, Medien, Einrichtung</li>
-          <li>Suche und Favoriten</li>
-          <li>Erreichbarkeit je Kontakt, zum Beispiel „24/7“</li>
-        </ul>
-      </div>
-    </div>
-    <p style="font-size:14.5px;color:var(--text-muted);">Weitere Ansichten, etwa zu Aufgaben und Lageprotokoll, zeigen wir in der Produktvorstellung.</p>
-  </div>
-</section>
-
-<section id="beispiel">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="kicker">Zwei Beispiele</p>
-      <h2>Vom Start der Lage bis zum Auftrag</h2>
-      <p>Das linke Beispiel folgt der gezeigten Ansicht „Erste Stunde“. Das rechte ist ein erfundener Ablauf zur Veranschaulichung und kein Screenshot.</p>
-    </div>
-    <div class="beispiel">
-      <div>
-        <h3>Erste Stunde in der Demo-Lage</h3>
-        <p class="kennzeichen">Nach der gezeigten Ansicht. Demo-Daten.</p>
-        <ol class="schritte">
-          <li><span><strong>Position übernehmen</strong>Der Stab sieht, welche Funktionen besetzt sind und welche fehlen.</span></li>
-          <li><span><strong>Lage in einem Satz erfassen</strong>Was ist passiert, was ist betroffen, seit wann, aus welcher Quelle.</span></li>
-          <li><span><strong>Sofortmaßnahmen und Handgriffe der eigenen Funktion abhaken</strong>Der Fortschritt wird angezeigt.</span></li>
-          <li><span><strong>Sitzungsrhythmus festlegen</strong>Erste Stabssitzung ansetzen und die Ablösung mitdenken.</span></li>
-        </ol>
-        <p style="margin:18px 0 0;font-size:14px;color:var(--text-muted);">Wie die Inhalte auf Ihr Haus und Ihren KAEP zugeschnitten werden, klären wir im Einzelfall. Die Anwendung ersetzt weder Einweisung noch den KAEP.</p>
-      </div>
-      <div>
-        <h3>Auftrag von der Meldung bis zur Rückmeldung</h3>
-        <p class="kennzeichen">Fiktives Beispiel, kein Screenshot. Alle Angaben erfunden.</p>
-        <ol class="schritte">
-          <li><span><strong>Meldung</strong>„Dieselvorrat für das Notstromaggregat in Haus C reicht voraussichtlich noch 18 Stunden.“</span></li>
-          <li><span><strong>Auftrag</strong>„Nachlieferung klären.“ Zuständig: Sachgebiet Logistik. Frist: 18:00 Uhr.</span></li>
-          <li><span><strong>Rückmeldung</strong>„Lieferung für 16:30 Uhr zugesagt.“ Der Auftrag wird abgeschlossen.</span></li>
-          <li><span><strong>Dokumentation</strong>Meldung, Auftrag und Rückmeldung sind im Lageprotokoll nachlesbar.</span></li>
-        </ol>
-        <p style="margin:18px 0 0;font-size:14px;color:var(--text-muted);">Wie genau Aufträge angelegt, zugewiesen und zurückgemeldet werden, zeigen wir in der Produktvorstellung.</p>
-      </div>
+<!-- FAQ -->
+<section class="dark faq" id="faq">
+  <div class="inner split">
+    <div class="reveal"><h2>Häufige Fragen</h2></div>
+    <div class="reveal">
+      <details><summary>Ist KRISENSTAB für den Realeinsatz freigegeben?</summary><p>Die Software ist in der Pilotphase. Jede Klinik legt den Einsatzumfang individuell fest und muss ihn selbst freigeben. KAEP, Ausbildung und Rückfallebenen wie Papier bleiben erforderlich.</p></details>
+      <details><summary>Welche Funktionen kann ich sehen?</summary><p>Die Bilder zeigen Lagemonitor, Übersicht, Aufträge, Lageprotokoll, Erste Stunde und Telefonliste. Aufgaben, Checklisten, Nachrichten und Lageprotokoll sind Teil des Piloten. Kontakte, Dokumente und Pläne sind teilweise umgesetzt. Funktionsbezogene Startseiten und Schichtübergaben sind geplant. <a href="/funktionen">Zum Entwicklungsstand</a></p></details>
+      <details><summary>Wie werden Betrieb und Datenschutz geregelt?</summary><p>Wir klären mit Ihrer IT und den Datenschutzverantwortlichen, welche Infrastruktur, Zugänge und Daten für die Erprobung infrage kommen. <a href="/betrieb">Betrieb und Sicherheit</a></p></details>
+      <details><summary>Was kostet die Teilnahme?</summary><p>Preise und Vertragsbedingungen sind noch nicht veröffentlicht. Wir besprechen die Konditionen für Ihre Klinik persönlich.</p></details>
     </div>
   </div>
 </section>
 
-<section class="alt" id="weiterentwicklung">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="kicker">Vorsorge und Übung</p>
-      <h2>Was über die Lage hinaus gedacht ist</h2>
-      <p>Die beiden folgenden Themen beschreiben wir bewusst zurückhaltend. Sie sind keine zugesagten Leistungen.</p>
+<!-- KONTAKT -->
+<section class="contact" id="kontakt">
+  <div class="inner split">
+    <div class="reveal">
+      <h2>Ihre persönliche<br>Demo.</h2>
+      <p>Dr. med. Fabian Schmidt und das Team der Notfallakademie entwickeln KRISENSTAB für Krankenhäuser. In der Produktvorstellung gehen wir auf Ihre Abläufe ein und beantworten Ihre Fragen zur Pilotphase.</p>
+      <a class="mail" href="mailto:kontakt@notfallakademie.org">kontakt@notfallakademie.org</a>
     </div>
-    <div class="two-col">
-      <div class="card">
-        <h3>Laufende Vorsorge und Risikomanagement</h3>
-        <p style="margin-bottom:12px;"><span class="pill pill-idee">Produktidee</span></p>
-        <p>Die Idee: Das System soll nicht nur in einer Lage oder Übung geöffnet werden, sondern auch für Vorsorge und Risikomanagement im Alltag nutzbar sein. In der Anwendung sind „Risiken“ und „Maßnahmen“ aufgeführt. Wie weit sie sich im Alltag nutzen lassen und wie sie mit einer aktivierten Lage verbunden sind, erläutern wir in der Produktvorstellung.</p>
+    <form class="reveal" method="post" action="/api/anfrage">
+      <input hidden id="website" tabindex="-1" autocomplete="off">
+      <label>Ich interessiere mich für
+        <select id="topic"><option>Produktdemo</option><option>Pilotpartnerschaft</option><option>Betrieb und Datenschutz</option></select>
+      </label>
+      <label>Name<input required autocomplete="name" id="person" maxlength="90"></label>
+      <label>Klinik oder Organisation<input required autocomplete="organization" id="clinic" maxlength="120"></label>
+      <label>Geschäftliche E-Mail<input required type="email" autocomplete="email" id="email" maxlength="150"></label>
+      <small>Wir nutzen Ihre Angaben zur Bearbeitung Ihrer Anfrage. Bitte keine Patientendaten angeben. <a href="/datenschutz">Datenschutz</a></small>
+      <div class="actions">
+        <button class="btn light-btn">Anfrage senden <svg><use href="#arrow"/></svg></button>
+        <button type="button" id="copy" class="link">Anfrage kopieren</button>
       </div>
-      <div class="card">
-        <h3>Übungen</h3>
-        <p style="margin-bottom:12px;"><span class="pill pill-anfrage">Stand auf Anfrage</span></p>
-        <p>Software kann eine Übung unterstützen. Übungsleitung, fachliche Vorbereitung und Auswertung bleiben Aufgaben von Personen. Zum Übungsbetrieb der Anwendung (Kennzeichnung einer Übung, Trennung von Echtdaten, Szenarien, Einspielung von Meldungen, Auswertung) machen wir hier keine Zusagen. Den aktuellen Stand nennen wir auf Anfrage.</p>
-      </div>
-    </div>
-    <p style="margin-top:28px;"><a href="/funktionen" class="btn btn-outline">Alle Funktionen und ihren Stand ansehen</a></p>
+      <output aria-live="polite"></output>
+    </form>
   </div>
 </section>
 
-<section id="pilot">
-  <div class="wrap">
-    <div class="two-col">
-      <div>
-        <p class="kicker">Pilotphase</p>
-        <h2>Pilotpartnerschaft</h2>
-        <p style="font-size:17px;">Wir suchen Krankenhäuser, die die Anwendung in ihrer Stabsarbeit erproben und uns zurückmelden, was im Alltag fehlt oder stört. Einrichtung, Einweisung, Umfang des Einsatzes (zum Beispiel zunächst im Übungsbetrieb) und Konditionen stimmen wir mit jedem Haus einzeln ab.</p>
-        <div class="hero-actions" style="margin-top:24px;margin-bottom:0;">
-          <a href="/pilotpartner" class="btn btn-primary btn-lg">Pilotphase im Detail</a>
-          <a href="/kontakt?anliegen=pilot" class="btn btn-outline btn-lg">Informationen anfordern</a>
-        </div>
-      </div>
-      <div class="hinweis-box">
-        <p><strong>Was wir hier nicht angeben</strong></p>
-        <p>Preise, Laufzeiten, Zahl der Plätze und Antwortzeiten sind nicht veröffentlicht. Wir nennen sie im Gespräch.</p>
-        <p><strong>Was Sie vorab klären können</strong></p>
-        <p>Betrieb, Datenschutz und Voraussetzungen im Krankenhausnetz. Die Fragen dazu finden Sie unter <a href="/betrieb">Betrieb und Sicherheit</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="anbieter">
-  <div class="wrap">
-    <div class="two-col">
-      <div>
-        <p class="kicker">Anbieter</p>
-        <h2>Entwickelt von der Notfallakademie</h2>
-        <p style="font-size:17px;">KRISENSTAB wird von der Die Notfallakademie UG (haftungsbeschränkt) in Berlin entwickelt. Das Unternehmen arbeitet im Krisenmanagement und in der Notfallkompetenz im Gesundheitswesen. Verantwortliche und Anschrift stehen im <a href="/impressum">Impressum</a>.</p>
-        <p><a href="https://notfallakademie.org" target="_blank" rel="noopener">notfallakademie.org<span class="sr-only"> (öffnet in neuem Tab)</span></a></p>
-      </div>
-      <div class="hinweis-box">
-        <p>Wir nennen hier keine Referenzkunden, Siegel oder Bewertungen. Es gibt keine, die wir belegen können.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="anfrage">
-  <div class="wrap">
-    <div class="cta-band">
-      <h2>Zwei Wege, mit uns ins Gespräch zu kommen</h2>
-      <p>Beide Wege laufen über dasselbe Kontaktformular. Ihr Anliegen wird vorausgewählt.</p>
-      <div class="wege">
-        <div class="weg">
-          <h3>Produktvorstellung</h3>
-          <p>Wir zeigen Ihnen die Anwendung an einer Demo-Lage und besprechen Ihre Fragen.</p>
-          <a href="/kontakt?anliegen=vorstellung" class="btn btn-primary">Produktvorstellung anfragen</a>
-        </div>
-        <div class="weg">
-          <h3>Pilotpartnerschaft</h3>
-          <p>Sie erhalten Informationen zu Ablauf, Voraussetzungen und Konditionen der Pilotphase.</p>
-          <a href="/kontakt?anliegen=pilot" class="btn btn-outline">Informationen zur Pilotphase</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a href="/" class="brand" style="margin-bottom:12px;" aria-label="KRISENSTAB, Startseite">
-          <span class="mark"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1a3346"/><g fill="none" stroke="#e7f2f4" stroke-width="2.4" stroke-linecap="round"><path d="M20 5V11.5"/><path d="M20 28.5V35"/><path d="M5 20H11.5"/><path d="M28.5 20H35"/><circle cx="20" cy="20" r="8.5"/></g><circle cx="20" cy="20" r="4" fill="#2a97ae"/></svg></span>
-          <span class="brand-name">KRISENSTAB<small>Stabsarbeit im Krankenhaus</small></span>
-        </a>
-        <p style="font-size:13.5px;max-width:300px;">Software zur Unterstützung der Stabsarbeit im Krankenhaus. Entwickelt von der Notfallakademie.</p>
-      </div>
-      <div>
-        <h4>Produkt</h4>
-        <ul>
-          <li><a href="/funktionen">Funktionen und Stand</a></li>
-          <li><a href="/#einblick">Einblick in die Anwendung</a></li>
-          <li><a href="/vergleich">Arbeitsweisen im Vergleich</a></li>
-          <li><a href="/betrieb">Betrieb und Sicherheit</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Pilotphase und Anbieter</h4>
-        <ul>
-          <li><a href="/pilotpartner">Pilotphase</a></li>
-          <li><a href="/leistungen">Leistungen und Einführung</a></li>
-          <li><a href="/vision">Vision</a></li>
-          <li><a href="https://notfallakademie.org" target="_blank" rel="noopener">Die Notfallakademie<span class="sr-only"> (öffnet in neuem Tab)</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Kontakt</h4>
-        <ul>
-          <li><a href="/kontakt">Kontaktformular</a></li>
-          <li><a href="mailto:kontakt@notfallakademie.org">kontakt@notfallakademie.org</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Die Notfallakademie · KRISENSTAB</span>
-      <nav aria-label="Rechtliches">
-        <a href="/impressum">Impressum</a>
-        <a href="/datenschutz">Datenschutz</a>
-      </nav>
-    </div>
+<dialog aria-label="Produktansicht"><button aria-label="Schließen">×</button><img alt=""></dialog>
+
+<footer>
+  <div class="inner foot">
+    <span class="brand"><img src="/assets/img/zeichen-hell.svg" alt="" width="22" height="22"><span>KRISENSTAB</span></span>
+    <span>© Die Notfallakademie UG (haftungsbeschränkt)</span>
+    <a href="/funktionen">Funktionen</a>
+    <a href="/pilotpartner">Pilotphase</a>
+    <a href="/betrieb">Betrieb und Sicherheit</a>
+    <a href="/vergleich">Vergleich</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/vision">Vision</a>
+    <a href="/kontakt">Kontakt</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=9"></script>
 </body>
 </html>

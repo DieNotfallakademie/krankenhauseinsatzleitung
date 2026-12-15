@@ -11,4 +11,5 @@
 - [Arbeitsweisen im Vergleich](https://krankenhauseinsatzleitung.com/vergleich): Papier, Whiteboard und KRISENSTAB je Aufgabe im Stab
 - [Leistungen und Einführung](https://krankenhauseinsatzleitung.com/leistungen): Bausteine einer Einführung
 - [Vision](https://krankenhauseinsatzleitung.com/vision): Haltung und Produktideen
+- [Krisenstab-Check](https://krankenhauseinsatzleitung.com/check): Selbsteinschätzung in neun Fragen, wie gut eine Krankenhausführung auf eine Krise vorbereitet ist (orientierend, keine Analyse vor Ort)
 - [Kontakt](https://krankenhauseinsatzleitung.com/kontakt): Produktvorstellung oder Informationen zur Pilotphase anfragen
